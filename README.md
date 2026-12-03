@@ -1,6 +1,6 @@
 # Site33
 
-*Site owned by LRfrog!*
+*Site owned by Pixelpill!*
 [https://www.youtube.com/channel/UCp6nlBTuz5ZB7Ba6KdlG6MA]
 
 ## Deployment
