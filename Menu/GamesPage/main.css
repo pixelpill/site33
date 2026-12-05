@@ -183,3 +183,23 @@ nav h1 {
     font-size: 5vw;
     text-shadow: 0 0 100px #2c7ffc;
     }
+
+document.querySelectorAll('#games a, .featured a').forEach(link => {
+    const img = link.querySelector('img');
+
+    if (img) {
+        let title = img.alt.trim();
+
+        // If no alt text exists, use the image filename
+        if (!title) {
+            title = img.src.split('/').pop()
+                .split('.')[0]
+                .replace(/[-_]/g, ' ');
+        }
+
+        title = title.replace(/\b\w/g, char => char.toUpperCase());
+
+        link.dataset.title = title;
+    }
+});
+
