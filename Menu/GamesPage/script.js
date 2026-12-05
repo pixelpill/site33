@@ -11,3 +11,25 @@ input.addEventListener('input', () => {
     }
   });
 });
+
+
+
+document.querySelectorAll('#games a, .featured a').forEach(link => {
+    const img = link.querySelector('img');
+
+    if (img) {
+        let title = img.alt.trim();
+
+        
+        if (!title) {
+            title = img.src.split('/').pop()
+                .split('.')[0]
+                .replace(/[-_]/g, ' ');
+        }
+
+        
+        title = title.replace(/\b\w/g, char => char.toUpperCase());
+
+        link.dataset.title = title;
+    }
+});
